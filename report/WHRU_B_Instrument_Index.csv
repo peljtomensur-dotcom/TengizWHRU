@@ -1,0 +1,60 @@
+#,Category,Tag Number,Description,Control Narrative,C&E Diagram,P&ID (Visual),Associated Interlock,Deviation / Notes
+1,Damper,TV-1840105-1B,Main Duct Damper (fail close),Yes,Yes,Yes,1840-SI-3101/3105/3113/3117,
+2,Damper,TV-1840105-2B,Bypass Damper (fail open),Yes,Yes,Yes,1840-SI-3101/3105/3117,
+3,Damper,HV-1847806-B,Guillotine Damper (motorized),Yes,Yes,Yes,1840-SI-3101/3105/3117,
+4,Damper,XV-1847846-B,Stack Weather Damper (fail open),Yes,Yes,Yes,1840-SI-3113,
+5,Valve,XV-1847847-B,Seal Air Block Valve,Yes,Yes,Yes,1840-SI-3113,
+6,Position Switch,ZSO-1840105-1B,Main Damper Open Status (SIS),Yes,No,TBD,,Not referenced in C&E
+7,Position Switch,ZSC-1840105-1B,Main Damper Closed Status (SIS),Yes,Yes,TBD,1840-SI-3113,
+8,Position Switch,ZIO-1840105-1B,Main Damper Open Indicator (PCS),Yes,No,TBD,,Not referenced in C&E
+9,Position Switch,ZIC-1840105-1B,Main Damper Closed Indicator (PCS),Yes,Yes,TBD,1840-SI-3113,
+10,Position Switch,ZSO-1840105-2B,Bypass Damper Open Status (SIS),Yes,No,TBD,,Not referenced in C&E
+11,Position Switch,ZSC-1840105-2B,Bypass Damper Closed Status (SIS),Yes,No,TBD,,Not referenced in C&E
+12,Position Switch,ZIO-1840105-2B,Bypass Damper Open Indicator (PCS),Yes,No,TBD,,Not referenced in C&E
+13,Position Switch,ZIC-1840105-2B,Bypass Damper Closed Indicator (PCS),Yes,No,TBD,,Not referenced in C&E
+14,Position Switch,ZIC-1847806-4B,Guillotine Closed Position,Yes,Yes (as ZSC-1847806-4B),TBD,,"DEVIATION: Tag prefix mismatch - Control uses ZIC, C&E Note 1 uses ZSC"
+15,Position Switch,ZIO-1847806-B,Guillotine Open Position,Yes,No,TBD,,Not referenced in C&E
+16,Position Switch,ZIC-1847846-B,Stack Weather Damper Closed,Yes,No,TBD,,Not referenced in C&E
+17,Position Switch,ZIO-1847846-B,Stack Weather Damper Open,Yes,No,TBD,,Not referenced in C&E
+18,Position Switch,ZSO-1847847-B,Seal Air Block Valve Open,Yes,Yes,TBD,1840-SI-3113,
+19,Position Switch,ZSC-1847847-B,Seal Air Block Valve Closed,Yes,No,TBD,,Not referenced in C&E
+20,Temperature,TIT-1847834-1B,Flue Gas Outlet Temp Transmitter 1 of 3,Yes,Yes,TBD,1840-SI-3101,
+21,Temperature,TIT-1847834-2B,Flue Gas Outlet Temp Transmitter 2 of 3,Yes,Yes,TBD,1840-SI-3101,
+22,Temperature,TIT-1847834-3B,Flue Gas Outlet Temp Transmitter 3 of 3,Yes,Yes,TBD,1840-SI-3101,
+23,Temperature,TAHH-1847834-B,Flue Gas Outlet High-High Temp Alarm (2oo3 logic),Yes,Yes,TBD,1840-SI-3101,Setpoint: 180C per Control Narrative Sec 5.3
+24,Temperature,TIT-1840105,Hot Oil Outlet Temp Transmitter,Yes,No,TBD,,Not referenced in C&E
+25,Temperature,TIC-1840105-2B,Hot Oil Temp Controller - Main Damper,Yes,No,TBD,,Not referenced in C&E
+26,Temperature,TIC-1840105-3B,Hot Oil Temp Controller - Bypass Damper,Yes,No,TBD,,Not referenced in C&E
+27,Pressure,PIC-1847816-B,Pressure Controller (bypass damper override),Yes,No,TBD,,Not referenced in C&E
+28,Pressure,PAL-1847821-B,Main Damper Seal Air Pressure Low Alarm,Yes,Yes,TBD,1840-I-1301,
+29,Pressure,TY-1840105-3B,High Selector (pressure override switch),Yes,No,TBD,,Not referenced in C&E
+30,Control Output,TY-1840105-1B,Main Damper Control Output (SIS),Yes,Yes,TBD,1840-SI-3101/3105/3117,
+31,Control Output,TY-1840105-4B,Bypass Damper Control Output (SIS),Yes,Yes,TBD,1840-SI-3101/3105/3117,
+32,Control Output,TY-1840105-5B,Bypass Damper Control Output (PCS from TIC-1840105-3B),Yes,No,TBD,,Not referenced in C&E
+33,Control Output,XY-1847847-B,Seal Air Block Valve Open Command,Yes,Yes,TBD,1840-SI-3113,
+34,Control Output,XY-1847846-B,Stack Weather Damper Close Command,Yes,Yes,TBD,1840-SI-3113,50 second delay after main damper closes
+35,Control Output,XY-1840082-1,WHRU B Trip Signal to GTG,Yes,No,TBD,1840-SI-3101/3105/3117,Not referenced in C&E
+36,Seal Air Fan,091-1840-PU-003-B-GB-01-A,Seal Air Fan A,Yes,No,Yes,1840-I-1301,Not referenced in C&E
+37,Seal Air Fan,091-1840-PU-003-B-GB-01-B,Seal Air Fan B,Yes,No,Yes,1840-I-1301,Not referenced in C&E
+38,Seal Air Fan,XL-1847807-3B,Fan A Remote/Local Selector,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+39,Seal Air Fan,XL-1847808-3B,Fan B Remote/Local Selector,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+40,Seal Air Fan,XL-1847807-1B,Fan A Available Status,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+41,Seal Air Fan,XL-1847808-1B,Fan B Available Status,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+42,Seal Air Fan,XL-1847807-2B,Fan A Running Status,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+43,Seal Air Fan,XL-1847808-2B,Fan B Running Status,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+44,Seal Air Fan,HS-1847807-1B,Fan A Start Command,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+45,Seal Air Fan,HS-1847808-1B,Fan B Start Command,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+46,Seal Air Fan,HS-1847807-2B,Fan A Stop Command,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+47,Seal Air Fan,HS-1847808-2B,Fan B Stop Command,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+48,Seal Air Fan,XA-1847807-8B,Fan Switch-over Alarm,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+49,Seal Air Fan,HS-1847807-8B,Fan Switch-over Alarm Reset,Yes,No,TBD,1840-I-1301,Not referenced in C&E
+50,Safety Input,XA-1840112,ESD Trip from Plant SIS (WHRU B),Yes,Yes,TBD,1840-SI-3105,
+51,Safety Input,XS-1840082-2,GTG Unit 2 Trip Signal to WHRU B,Yes,No,TBD,1840-SI-3117,Not referenced in C&E
+52,Alarm,XA-1847834-B,Interlock 1840-SI-3101 Activated Alarm,Yes,Yes,TBD,1840-SI-3101,
+53,Alarm,XA-1840112-3,Interlock 1840-SI-3105 Activated Alarm,Yes,Yes (as XA-1840112-S),TBD,1840-SI-3105,DEVIATION: Tag suffix mismatch - Control '-3' vs C&E '-S'
+54,Alarm,XA-1840105,Interlock 1840-SI-3113 Activated Alarm,Yes,Yes,TBD,1840-SI-3113,
+55,Alarm,XA-1840082-2,Interlock 1840-SI-3117 Activated Alarm,Yes,No,TBD,1840-SI-3117,Not referenced in C&E
+56,Reset,HS-1847834-B,Interlock 1840-SI-3101 Reset Push Button,Yes,Yes,TBD,1840-SI-3101,
+57,Reset,HS-1840112-5,Interlock 1840-SI-3105 Reset Push Button,Yes,Yes (as HS-1840112-S),TBD,1840-SI-3105,DEVIATION: Tag suffix mismatch - Control '-5' vs C&E '-S'
+58,Reset,HS-1840105-3,Interlock 1840-SI-3113 Reset Push Button,Yes,Yes (as HS-1840105-S),TBD,1840-SI-3113,DEVIATION: Tag suffix mismatch - Control '-3' vs C&E '-S'
+59,Reset,HS-1840082-4,Interlock 1840-SI-3117 Reset Push Button,Yes,No,TBD,1840-SI-3117,Not referenced in C&E

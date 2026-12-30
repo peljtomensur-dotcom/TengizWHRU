@@ -1,0 +1,18 @@
+#,Instrument / Signal,Associated Interlock Tag,Interlock Tag Shown on P&ID?,Verification Notes
+1,TAHH-1847834-B,1840-SI-3101,Partial / Unclear,Image analysis suggests interlock label may be present near temperature instrument cluster; requires manual verification on full-resolution P&ID
+2,TIT-1847834-1B,1840-SI-3101,Not Verified,Temperature transmitter visible on P&ID; interlock tag association not confirmable from extracted image
+3,TIT-1847834-2B,1840-SI-3101,Not Verified,Temperature transmitter visible on P&ID; interlock tag association not confirmable from extracted image
+4,TIT-1847834-3B,1840-SI-3101,Not Verified,Temperature transmitter visible on P&ID; interlock tag association not confirmable from extracted image
+5,XA-1840112,1840-SI-3105,Not Verified,ESD trip input; P&ID image resolution insufficient to confirm interlock tag label
+6,ZIC-1840105-1B,1840-SI-3113,Not Verified,Main damper closed indicator; interlock tag next to instrument not confirmable
+7,ZSC-1840105-1B,1840-SI-3113,Not Verified,Main damper closed status; interlock tag next to instrument not confirmable
+8,XS-1840082-2,1840-SI-3117,Not Verified,GTG trip input; likely on GTG P&ID not WHRU P&ID; interlock tag not confirmable
+9,PAL-1847821-B,1840-I-1301,Partial / Unclear,Image analysis suggests 1840-I-1301 label may be visible near seal air section; requires manual verification
+10,TV-1840105-1B,1840-SI-3101/3105/3113/3117,Not Verified,Main damper visible on P&ID; interlock function tags next to damper not confirmable
+11,TV-1840105-2B,1840-SI-3101/3105/3117,Not Verified,Bypass damper visible on P&ID; interlock function tags next to damper not confirmable
+12,HV-1847806-B,1840-SI-3101/3105/3117,Not Verified,Guillotine visible on P&ID; interlock function tags next to guillotine not confirmable
+13,XV-1847846-B,1840-SI-3113,Not Verified,Stack weather damper visible on P&ID; interlock function tag next to damper not confirmable
+14,XV-1847847-B,1840-SI-3113,Not Verified,Seal air block valve visible on P&ID; interlock function tag next to valve not confirmable
+15,HS-1847834-B,1840-SI-3101,Not Verified,Reset push button typically not shown on P&ID; verify on cause & effect or panel layout drawing
+16,HS-1840112-5,1840-SI-3105,Not Verified,Reset push button typically not shown on P&ID; verify on cause & effect or panel layout drawing
+17,XA-1847834-B,1840-SI-3101,Not Verified,Alarm annotation; verify if shown on P&ID or only in alarm list
